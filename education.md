@@ -30,13 +30,9 @@ permalink: /education/
 - **Acitivity**: Locking Team Leader of the Tongji C4Family Street Dance Association.
 - Entrance score: 666/750; rank 550–600/~126k (Chongqing, 2019).
 
-## Academic awards
+## Academic service
 
-- **KTH Scholarship** (2024 intake): SEK 360,000.
-- **Shanghai second prize**, National Mathematical Modeling Competition, during undergraduate studies at Tongji University.
-- **Shanghai second prize**, National Statistical Modeling Competition, during undergraduate studies at Tongji University.
-- **Excellent Undergraduate Scholarship**, Tongji University.
-- **Social Engagement Scholarship**, Tongji University.
+- Reviewer: CASPT & Transit Data 2027
 
 ## Skills
 
@@ -45,3 +41,8 @@ permalink: /education/
 - **GIS and spatial analysis**: ArcGIS Pro, PostGIS/PostgreSQL, SUMO.
 - **Operations research**: mixed-integer programming and graph-based flow modelling.
 - **Languages**: Mandarin (native); English (proficient, IELTS 8.0); Swedish (beginner); German (beginner, University Band 6); French (beginner, University Band 4).
+
+## Academic awards
+
+- **KTH Scholarship** (2024 intake): SEK 360,000.
+- **Excellent Undergraduate Scholarship**, Tongji University.
