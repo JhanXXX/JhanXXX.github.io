@@ -6,7 +6,7 @@ permalink: /education/
 ## KTH Royal Institute of Technology, Stockholm, Sweden
 
 **Doctor of Philosophy**  
-*2026 - Present · Geodesy and Geoinformatics*
+*2026 - Present · Geoinformatics*
 
 - **Research context**: Digital twins, GeoBIM, inverse geological modelling, sensor and telematics data analysis, logistics & optimization.
 - **Methods**: Geospatial databases, data science, model predictive control, reinforcement learning.
