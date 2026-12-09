@@ -32,7 +32,7 @@ permalink: /education/
 
 ## Academic service
 
-- Reviewer: CASPT & Transit Data 2027
+- External reviewer: CASPT & Transit Data 2027
 
 ## Skills
 
