@@ -44,5 +44,5 @@ permalink: /education/
 
 ## Academic awards
 
-- **KTH Scholarship** (2024 intake): SEK 360,000.
+- **KTH Scholarship** (2024 intake).
 - **Excellent Undergraduate Scholarship**, Tongji University.
