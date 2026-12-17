@@ -19,6 +19,12 @@ hide_title: true
 ![BlackMythWukong]({{ '/assets/steam/BlackMythWukong.png' | relative_url }}){:style="max-width: 720px; width: 100%;"}
 
 ## Steam Annual Repo
+
+
+### 2026
+
+![Steam annual screenshot for 2026]({{ '/assets/steam/2026.png' | relative_url }})
+
 ### 2025
 
 ![Steam annual screenshot for 2025]({{ '/assets/steam/2025.png' | relative_url }})
